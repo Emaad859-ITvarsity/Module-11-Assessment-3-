@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Blog App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Mini Blog</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h2>Welcome to My Mini Blog</h2>
+                <p>Discover amazing stories and insights</p>
+            </section>
+
+            <section class="blog-posts">
+                <h2>Latest Posts</h2>
+                
+                <article class="post">
+                    <div class="post-image">
+                        <!-- Image 1 - Add your image source here -->
+                        <img src="img/img/mind.jpg" alt="Blog post image 1" class="blog-image">
+                    </div>
+                    <div class="post-content">
+                        <h3>First Creative Thinking inside the mind</h3>
+                        <p class="post-meta">Published on <span class="date">March 15, 2024</span></p>
+                        <p>This is the first blog post content. You can write about anything you want here. Add your own content and make it engaging for your readers.</p>
+                        <button class="read-more" onclick="toggleContent(this)">Read More</button>
+                        <div class="full-content" style="display: none;">
+                            <p>This is the extended content that appears when you click "Read More". You can add more detailed information, stories, or insights here.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post">
+                    <div class="post-image">
+                        <!-- Image 2 - Add your image source here -->
+                        <img src="img/img/light.jpg" alt="Blog post image 2" class="blog-image">
+                    </div>
+                    <div class="post-content">
+                        <h3>Second Interesting Article</h3>
+                        <p class="post-meta">Published on <span class="date">March 12, 2024</span></p>
+                        <p>Here's another fascinating blog post that will capture your readers' attention. Make sure to add compelling content.</p>
+                        <button class="read-more" onclick="toggleContent(this)">Read More</button>
+                        <div class="full-content" style="display: none;">
+                            <p>Extended content for the second blog post goes here. Share more insights and detailed information.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post">
+                    <div class="post-image">
+                        <!-- Image 3 - Add your image source here -->
+                        <img src="img/img/iidea.jpg" alt="Blog post image 3" class="blog-image">
+                    </div>
+                    <div class="post-content">
+                        <h3>Third Creative Post</h3>
+                        <p class="post-meta">Published on <span class="date">March 10, 2024</span></p>
+                        <p>This third post showcases creativity and innovation. Share your unique perspective and ideas with your audience.</p>
+                        <button class="read-more" onclick="toggleContent(this)">Read More</button>
+                        <div class="full-content" style="display: none;">
+                            <p>More detailed content for your third blog post. Keep your readers engaged with valuable information.</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="image-gallery">
+                <h2>Photo Gallery</h2>
+                <div class="gallery-grid">
+                    <!-- Image 4 - Add your image source here -->
+                    <div class="gallery-item">
+                        <img src="img/img/lee.jpg" alt="Gallery image 4" class="gallery-image" onclick="openModal(this)">
+                    </div>
+                    
+                    <!-- Image 5 - Add your image source here -->
+                    <div class="gallery-item">
+                        <img src="img/img/john.jpg" alt="Gallery image 5" class="gallery-image" onclick="openModal(this)">
+                    </div>
+                    
+                    <!-- Image 6 - Add your image source here -->
+                    <div class="gallery-item">
+                        <img src="img/img/jane.jpg" alt="Gallery image 6" class="gallery-image" onclick="openModal(this)">
+                    </div>
+                    
+                    <!-- Image 7 - Add your image source here -->
+                    <div class="gallery-item">
+                        <img src="img/img/dave.jpg" alt="Gallery image 7" class="gallery-image" onclick="openModal(this)">
+                    </div>
+                    
+                    <!-- Image 8 - Add your image source here -->
+                    <div class="gallery-item">
+                        <img src="img/img/bob.jpg" alt="Gallery image 8" class="gallery-image" onclick="openModal(this)">
+                    </div>
+                    
+                    <!-- Image 9 - Add your image source here -->
+                    <div class="gallery-item">
+                        <img src="img/img/andile.jpg" alt="Gallery image 9" class="gallery-image" onclick="openModal(this)">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mini Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for image viewing -->
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
